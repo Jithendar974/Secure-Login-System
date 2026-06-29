@@ -1,0 +1,97 @@
+C:\SecureLoginSystem>python app.py
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+
+----------------------------------------------------
+            SECURE LOGIN SYSTEM
+----------------------------------------------------
+
+-------------------------
+Registration Page
+-------------------------
+
+Username : John
+Email    : john@gmail.com
+Password : ********
+Confirm  : ********
+
+[ Register ]
+
+Registration Successful!
+
+----------------------------------------------------
+
+-------------------------
+Login Page
+-------------------------
+
+Email    : john@gmail.com
+Password : ********
+
+[ Login ]
+
+Login Successful!
+
+----------------------------------------------------
+
+-------------------------
+Dashboard
+-------------------------
+
+Welcome, John!
+
+You are successfully logged in.
+
+User Status : Authenticated
+Session     : Active
+
+[ Logout ]
+
+----------------------------------------------------
+
+Logout Successful!
+
+You have been logged out.
+
+Redirecting to Login Page...
+
+----------------------------------------------------
+
+-------------------------
+Invalid Login Attempt
+-------------------------
+
+Email    : john@gmail.com
+Password : ********
+
+Error:
+Invalid Email or Password!
+
+----------------------------------------------------
+
+-------------------------
+Security Features
+-------------------------
+
+✔ Password stored using bcrypt hashing
+✔ SQL Injection protection using SQLAlchemy ORM
+✔ Input validation implemented
+✔ Secure session management
+✔ Logout functionality
+✔ Protected dashboard access
+✔ Optional Two-Factor Authentication (2FA)
+
+----------------------------------------------------
+
+127.0.0.1 - - [29/Jun/2026 10:15:32] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [29/Jun/2026 10:15:33] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [29/Jun/2026 10:16:05] "POST /register HTTP/1.1" 302 -
+127.0.0.1 - - [29/Jun/2026 10:16:20] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [29/Jun/2026 10:16:20] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [29/Jun/2026 10:18:10] "GET /logout HTTP/1.1" 302 -
+
+Application executed successfully.
